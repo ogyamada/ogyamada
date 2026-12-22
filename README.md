@@ -61,7 +61,6 @@ I want to build the opposite: systems as easy to use as AI, but designed to keep
 - `Nov 22` Opened [#9](undefined) in [DZBuild-com/dzship](https://github.com/DZBuild-com/dzship)
 - `Nov 22` Opened [#8](undefined) in [DZBuild-com/dzship](https://github.com/DZBuild-com/dzship)
 - `Nov 22` Released [v1.3.0](https://github.com/DZBuild-com/dzship/releases/tag/v1.3.0) of [DZBuild-com/dzship](https://github.com/DZBuild-com/dzship)
-- `Nov 22` Opened [#7](undefined) in [DZBuild-com/dzship](https://github.com/DZBuild-com/dzship)
 <!--ACTIVITY:END-->
 
 ### Writing
