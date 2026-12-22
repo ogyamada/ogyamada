@@ -56,7 +56,6 @@ I want to build the opposite: systems as easy to use as AI, but designed to keep
 <!--ACTIVITY:START-->
 - `Nov 22` Pushed to [DZBuild-com/dzship](https://github.com/DZBuild-com/dzship)
 - `Nov 22` Opened issue [#3898](https://github.com/upstash/context7/issues/3898) in [upstash/context7](https://github.com/upstash/context7)
-- `Nov 22` Opened [#11](undefined) in [DZBuild-com/dzship](https://github.com/DZBuild-com/dzship)
 <!--ACTIVITY:END-->
 
 ### Writing
