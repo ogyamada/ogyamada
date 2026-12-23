@@ -14,9 +14,9 @@
 <!--STATS:START-->
 <table align="center"><tr>
 <td align="center"><b>12,393</b><br><sub>contributions · last year</sub></td>
-<td align="center"><b>1 days</b><br><sub>current streak</sub></td>
+<td align="center"><b>0 days</b><br><sub>current streak</sub></td>
 <td align="center"><b>103 days</b><br><sub>longest streak</sub></td>
-<td align="center"><b>319 / 367</b><br><sub>active days</sub></td>
+<td align="center"><b>319 / 368</b><br><sub>active days</sub></td>
 </tr></table>
 <!--STATS:END-->
 
@@ -54,8 +54,8 @@ I want to build the opposite: systems as easy to use as AI, but designed to keep
 ### Recently
 
 <!--ACTIVITY:START-->
+- `Dec 22` Pushed to [orwilDz/dzbuild-pos](https://github.com/orwilDz/dzbuild-pos)
 - `Nov 22` Pushed to [DZBuild-com/dzship](https://github.com/DZBuild-com/dzship)
-- `Nov 22` Opened issue [#3898](https://github.com/upstash/context7/issues/3898) in [upstash/context7](https://github.com/upstash/context7)
 <!--ACTIVITY:END-->
 
 ### Writing
