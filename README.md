@@ -54,6 +54,7 @@ I want to build the opposite: systems as easy to use as AI, but designed to keep
 ### Recently
 
 <!--ACTIVITY:START-->
+- `Dec 30` Pushed to [agentbag/agentbag](https://github.com/agentbag/agentbag)
 - `Dec 30` Released [v0.2.0](https://github.com/agentbag/agentbag/releases/tag/v0.2.0) of [agentbag/agentbag](https://github.com/agentbag/agentbag)
 - `Dec 29` Starred [agentbag/agentbag](https://github.com/agentbag/agentbag)
 - `Dec 22` Pushed to [DZBuild-com/dzbuild-pos](https://github.com/DZBuild-com/dzbuild-pos)
